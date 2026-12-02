@@ -12,7 +12,7 @@ source:
   sha256: 066842324099b2a9ee7363713c022016384d44569a8edf702fdd992356f1054c
 
 build:
-  number: 4
+  number: 5
 
 requirements:
   build:
@@ -25,10 +25,10 @@ requirements:
     - gz-cmake3
     - if: build_platform != target_platform
       then:
-        - librobotraconteur >=1.3.0
+        - librobotraconteur >=1.3.2
   host:
-    - librobotraconteur >=1.3.0
-    - robotraconteur_companion >=0.4.4
+    - librobotraconteur >=1.3.2
+    - robotraconteur_companion >=0.4.4 *_2
     - libgz-sim
     - libboost-devel
     - yaml-cpp
